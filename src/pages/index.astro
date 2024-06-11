@@ -1,0 +1,75 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Badge from "../components/Badge.astro";
+import SectionContainer from "../components/SectionContainer.astro";
+import LinkedInIcon from "../components/icons/LinkedIn.astro";
+import GitHubIcon from "../components/icons/GitHub.astro";
+import MailIcon from "../components/icons/Mail.astro";
+import Briefcase from "../components/icons/Briefcase.astro";
+import SocialPill from "../components/SocialPill.astro";
+import Experience from "../components/Experience.astro";
+import CodeIcon from "../components/icons/Code.astro";
+import Projects from "../components/Projects.astro";
+---
+
+<Layout title="Portafolio de Gonzalo Ramirez - Desarrollador y Programador Web"
+description="Contrata a Gonzalo Ramirez para crear tu aplicación web. Desarrollador y Programador Web."
+>
+  <main class="px-4">
+    <SectionContainer class="flex flex-col py-44 pb-24">
+      <div class="w-full h-full flex justify-center items-center lg:w-[80%] lg:h-auto lg:mx-auto">
+        <img
+          class="border-8 rounded-full border-gray-700 w-100"
+          src="https://media.licdn.com/dms/image/D4D03AQGxzscuM10zpQ/profile-displayphoto-shrink_200_200/0/1708542557169?e=2147483647&v=beta&t=cNiuAiydMc4SdkHl6M4dHWQzZ8y7OWmDtaUlm8iiwzQ"
+          alt="gonza photo"
+        />
+      </div>
+      <div class="w-full lg:w-auto text-center lg:text-left mt-8 lg:mt-0 lg:ml-8">
+        <h1 class="text-white text-3xl md:text-4xl lg:text-5xl font-bold pb-2 lg:pb-4">
+          Gonzalo Ramirez 
+        </h1>
+        <a href="https://www.linkedin.com/in/gonzalo-ramirez-18ba37208/" class="block mt-2">
+          <Badge>Disponible para trabajar</Badge>
+        </a>
+        <h2 class="text-xl lg:text-2xl py-4 text-center lg:text-left">
+          <span class="text-orange-300 block">Desarrollador Web Full Stack. 🚀</span>
+          <span class="block opacity-75 lg:mt-2">De Córdoba, Argentina. </span>
+        </h2>
+  
+        <nav class="flex gap-x-4 justify-center lg:justify-start py-2">
+            <SocialPill href="https://www.linkedin.com/in/gonzalo-ramirez-18ba37208/">
+              <LinkedInIcon class="size-5" />
+              LinkedIn
+            </SocialPill>
+            <SocialPill href="https://github.com/gonziramirez">
+              <GitHubIcon class="size-5" />
+              GitHub
+            </SocialPill>
+            <SocialPill href="mailto:gonziramirez2001@gmail.com">
+              <MailIcon class="size-5" />
+              gonziramirez2001@gmail.com
+            </SocialPill>
+        </nav>
+        
+      </div>
+      
+    </SectionContainer>
+
+    <SectionContainer id="experience">
+      <h2 class="flex items-center gap-x-3 text-3xl font-semibold mb-6">
+        <Briefcase class="size-7"/>  
+        Experiencia
+      </h2>
+      <Experience />
+    </SectionContainer>
+
+
+    <SectionContainer id="proyectos">
+      <h2 class="flex items-center gap-x-3 text-3xl font-semibold mb-6">
+        <CodeIcon class="size-7"/>  
+        Proyectos
+      </h2>
+      <Projects />
+    </SectionContainer>
+  </main>
+</Layout>

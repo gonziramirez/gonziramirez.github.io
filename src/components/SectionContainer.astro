@@ -1,0 +1,8 @@
+---
+const { class: className, id} = Astro.props
+---
+
+
+<section id={id} class=`${className} lg:flex-row items-center lg:items-start w-full mx-auto lg:w-[768px] pb-24`>
+    <slot />
+</section>
